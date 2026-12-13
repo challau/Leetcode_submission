@@ -26,4 +26,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/challau/Leetcode_submission/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
+## String
+|  |
+| ------- |
+| [1844-replace-all-digits-with-characters](https://github.com/challau/Leetcode_submission/tree/master/1844-replace-all-digits-with-characters) |
 <!---LeetCode Topics End-->
