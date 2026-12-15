@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/challau/Leetcode_submission/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
+| [1992-find-all-groups-of-farmland](https://github.com/challau/Leetcode_submission/tree/master/1992-find-all-groups-of-farmland) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/challau/Leetcode_submission/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Math
 |  |
@@ -26,8 +27,17 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/challau/Leetcode_submission/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
+| [1992-find-all-groups-of-farmland](https://github.com/challau/Leetcode_submission/tree/master/1992-find-all-groups-of-farmland) |
 ## String
 |  |
 | ------- |
 | [1844-replace-all-digits-with-characters](https://github.com/challau/Leetcode_submission/tree/master/1844-replace-all-digits-with-characters) |
+## Depth-First Search
+|  |
+| ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/challau/Leetcode_submission/tree/master/1992-find-all-groups-of-farmland) |
+## Breadth-First Search
+|  |
+| ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/challau/Leetcode_submission/tree/master/1992-find-all-groups-of-farmland) |
 <!---LeetCode Topics End-->
