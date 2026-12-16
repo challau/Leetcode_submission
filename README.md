@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/challau/Leetcode_submission/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [1992-find-all-groups-of-farmland](https://github.com/challau/Leetcode_submission/tree/master/1992-find-all-groups-of-farmland) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/challau/Leetcode_submission/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/challau/Leetcode_submission/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Math
 |  |
 | ------- |
@@ -40,4 +41,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1992-find-all-groups-of-farmland](https://github.com/challau/Leetcode_submission/tree/master/1992-find-all-groups-of-farmland) |
+## Dynamic Programming
+|  |
+| ------- |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/challau/Leetcode_submission/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 <!---LeetCode Topics End-->
