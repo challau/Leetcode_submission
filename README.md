@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0611-valid-triangle-number](https://github.com/challau/Leetcode_submission/tree/master/0611-valid-triangle-number) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/challau/Leetcode_submission/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [1992-find-all-groups-of-farmland](https://github.com/challau/Leetcode_submission/tree/master/1992-find-all-groups-of-farmland) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/challau/Leetcode_submission/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -16,14 +17,17 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0611-valid-triangle-number](https://github.com/challau/Leetcode_submission/tree/master/0611-valid-triangle-number) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/challau/Leetcode_submission/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Sorting
 |  |
 | ------- |
+| [0611-valid-triangle-number](https://github.com/challau/Leetcode_submission/tree/master/0611-valid-triangle-number) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/challau/Leetcode_submission/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Binary Search
 |  |
 | ------- |
+| [0611-valid-triangle-number](https://github.com/challau/Leetcode_submission/tree/master/0611-valid-triangle-number) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/challau/Leetcode_submission/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 ## Matrix
 |  |
@@ -50,4 +54,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/challau/Leetcode_submission/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
+## Two Pointers
+|  |
+| ------- |
+| [0611-valid-triangle-number](https://github.com/challau/Leetcode_submission/tree/master/0611-valid-triangle-number) |
 <!---LeetCode Topics End-->
