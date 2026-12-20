@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/challau/Leetcode_submission/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/challau/Leetcode_submission/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/challau/Leetcode_submission/tree/master/1992-find-all-groups-of-farmland) |
+| [2104-sum-of-subarray-ranges](https://github.com/challau/Leetcode_submission/tree/master/2104-sum-of-subarray-ranges) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/challau/Leetcode_submission/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/challau/Leetcode_submission/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/challau/Leetcode_submission/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
@@ -61,4 +62,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0611-valid-triangle-number](https://github.com/challau/Leetcode_submission/tree/master/0611-valid-triangle-number) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/challau/Leetcode_submission/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+## Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/challau/Leetcode_submission/tree/master/2104-sum-of-subarray-ranges) |
+## Monotonic Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/challau/Leetcode_submission/tree/master/2104-sum-of-subarray-ranges) |
 <!---LeetCode Topics End-->
