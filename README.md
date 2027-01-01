@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/challau/Leetcode_submission/tree/master/0278-first-bad-version) |
 | [0611-valid-triangle-number](https://github.com/challau/Leetcode_submission/tree/master/0611-valid-triangle-number) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/challau/Leetcode_submission/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 ## Matrix
@@ -127,4 +128,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/challau/Leetcode_submission/tree/master/1791-find-center-of-star-graph) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/challau/Leetcode_submission/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
